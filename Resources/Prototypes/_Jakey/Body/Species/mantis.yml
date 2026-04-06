@@ -1,0 +1,100 @@
+- type: markingsGroup
+  parent: Undergarments
+  id: Mantis
+
+- type: entity
+  parent: BaseSpeciesAppearance
+  id: AppearanceMantis
+  categories: [ HideSpawnMenu ]
+  name: mantis appearance
+  components:
+  - type: Inventory
+    speciesId: mantis
+  - type: InitialBody
+    organs:
+      Torso: OrganMantisTorso
+      Head: OrganMantisHead
+      ArmLeft: OrganMantisArmLeft
+      ArmRight: OrganMantisArmRight
+      LegLeft: OrganMantisLegLeft
+      LegRight: OrganMantisLegRight
+      Eyes: OrganMantisEyes
+  - type: HumanoidProfile
+    species: Mantis
+
+- type: entity
+  parent:
+  - AppearanceMantis
+  - BaseSpeciesMobOrganic
+  id: MobMantis
+  name: Urist McBugs
+
+  # Organs
+
+- type: entity
+  parent: OrganBase
+  id: OrganMantis
+  abstract: true
+  suffix: Mantis
+
+- type: entity
+  id: OrganMantisMetabolizer
+  abstract: true
+  components:
+  - type: Metabolizer
+    metabolizerTypes: [ Mantis ]
+
+- type: entity
+  parent: OrganMantis
+  id: OrganMantisInternal
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Vox/organs.rsi # Same as vox as placeholder
+
+- type: entity
+  id: OrganMantisVisual
+  abstract: true
+  components:
+  - type: VisualOrgan
+    data:
+      sprite: _Jakey/Mobs/Species/Mantis/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Mantis
+
+- type: entity
+  parent: [ OrganMantis, OrganMantisVisual ]
+  id: OrganMantisEternal
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Jakey/Mobs/Species/Mantis/parts.rsi
+
+- type: entity
+  parent: [ OrganBaseTorso, OrganMantisEternal]
+  id: OrganMantisTorso
+
+- type: entity
+  parent: [ OrganBaseHead, OrganMantisEternal]
+  id: OrganMantisHead
+
+- type: entity
+  parent: [ OrganBaseArmLeft, OrganMantisEternal]
+  id: OrganMantisArmLeft
+
+- type: entity
+  parent: [ OrganBaseArmRight, OrganMantisEternal]
+  id: OrganMantisArmRight
+
+- type: entity
+  parent: [ OrganBaseLegLeft, OrganMantisEternal]
+  id: OrganMantisLegLeft
+
+- type: entity
+  parent: [ OrganBaseLegRight, OrganMantisEternal]
+  id: OrganMantisLegRight
+
+- type: entity
+  parent: [ OrganMantisVisual, OrganBaseEyes, OrganMantisInternal ]
+  id: OrganMantisEyes

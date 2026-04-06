@@ -1,0 +1,7 @@
+- type: species
+  id: Mantis
+  name: species-name-mantis
+  roundStart: true
+  prototype: MobMantis
+  dollPrototype: AppearanceMantis
+  skinColoration: Hues
