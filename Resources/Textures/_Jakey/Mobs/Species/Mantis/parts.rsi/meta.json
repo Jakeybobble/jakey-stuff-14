@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "By Jacob [TODO: UPDATE COPYRIGHT WHEN LINK EXISTS]",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+        "name": "eyes",
+        "directions": 4
+    },
+    {
+        "name": "full"
+    },
+    {
+        "name": "head",
+        "directions": 4
+    },
+    {
+        "name": "torso",
+        "directions": 4
+    },
+    {
+        "name": "rarm",
+        "directions": 4
+    },
+    {
+        "name": "larm",
+        "directions": 4
+    },
+    {
+        "name": "rlegs",
+        "directions": 4
+    },
+    {
+        "name": "llegs",
+        "directions": 4
+    },
+    {
+        "name": "mantis_m",
+        "directions": 4
+    }
+  ]
+}
