@@ -6,18 +6,28 @@
   parent: BaseSpeciesAppearance
   id: AppearanceShrimp
   categories: [ HideSpawnMenu ]
-  name: mantis appearance
+  name: shrimp appearance
   components:
   - type: Inventory
-    speciesId: mantis
+    speciesId: shrimp
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Jakey/Mobs/Species/Shrimp/displacement.rsi
+            state: jumpsuit
   - type: InitialBody
     organs:
       Torso: OrganShrimpTorso
       Head: OrganShrimpHead
       ArmLeft: OrganShrimpArmLeft
       ArmRight: OrganShrimpArmRight
+      HandLeft: OrganShrimpHandLeft
+      HandRight: OrganShrimpHandRight
       LegLeft: OrganShrimpLegLeft
       LegRight: OrganShrimpLegRight
+      FootLeft: OrganShrimpFootLeft
+      FootRight: OrganShrimpFootRight
       Eyes: OrganShrimpEyes
 
       Brain: OrganHumanBrain
@@ -75,35 +85,51 @@
 
 - type: entity
   parent: [ OrganShrimp, OrganShrimpVisual ]
-  id: OrganShrimpEternal
+  id: OrganShrimpExternal
   abstract: true
   components:
   - type: Sprite
     sprite: _Jakey/Mobs/Species/Shrimp/parts.rsi
 
 - type: entity
-  parent: [ OrganBaseTorso, OrganShrimpEternal]
+  parent: [ OrganBaseTorso, OrganShrimpExternal]
   id: OrganShrimpTorso
 
 - type: entity
-  parent: [ OrganBaseHead, OrganShrimpEternal]
+  parent: [ OrganBaseHead, OrganShrimpExternal]
   id: OrganShrimpHead
 
 - type: entity
-  parent: [ OrganBaseArmLeft, OrganShrimpEternal]
+  parent: [ OrganBaseArmLeft, OrganShrimpExternal]
   id: OrganShrimpArmLeft
 
 - type: entity
-  parent: [ OrganBaseArmRight, OrganShrimpEternal]
+  parent: [ OrganBaseArmRight, OrganShrimpExternal]
   id: OrganShrimpArmRight
 
 - type: entity
-  parent: [ OrganBaseLegLeft, OrganShrimpEternal]
+  parent: [ OrganBaseLegLeft, OrganShrimpExternal]
   id: OrganShrimpLegLeft
 
 - type: entity
-  parent: [ OrganBaseLegRight, OrganShrimpEternal]
+  parent: [ OrganBaseLegRight, OrganShrimpExternal]
   id: OrganShrimpLegRight
+
+- type: entity
+  parent: [ OrganBaseFootLeft, OrganShrimpExternal]
+  id: OrganShrimpFootLeft
+
+- type: entity
+  parent: [ OrganBaseFootRight, OrganShrimpExternal]
+  id: OrganShrimpFootRight
+
+- type: entity
+  parent: [ OrganBaseHandLeft, OrganShrimpExternal]
+  id: OrganShrimpHandLeft
+
+- type: entity
+  parent: [ OrganBaseHandRight, OrganShrimpExternal]
+  id: OrganShrimpHandRight
 
 - type: entity
   parent: [ OrganShrimpVisual, OrganBaseEyes, OrganShrimpInternal ]
