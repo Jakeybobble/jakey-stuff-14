@@ -1,0 +1,7 @@
+- type: species
+  id: Shrimp
+  name: species-name-shrimp
+  roundStart: true
+  prototype: MobShrimp
+  dollPrototype: AppearanceShrimp
+  skinColoration: Hues
