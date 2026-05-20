@@ -1,0 +1,7 @@
+- type: species
+  id: Crabbid
+  name: species-name-crabbid
+  roundStart: true
+  prototype: MobCrabbid
+  dollPrototype: AppearanceCrabbid
+  skinColoration: Hues

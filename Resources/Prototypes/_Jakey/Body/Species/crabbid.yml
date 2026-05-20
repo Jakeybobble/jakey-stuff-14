@@ -1,0 +1,136 @@
+- type: markingsGroup
+  parent: Undergarments
+  id: Crabbid
+
+- type: entity
+  parent: BaseSpeciesAppearance
+  id: AppearanceCrabbid
+  categories: [ HideSpawnMenu ]
+  name: crabbid appearance
+  components:
+  - type: Inventory
+    speciesId: crabbid
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _Jakey/Mobs/Species/Crabbid/displacement.rsi
+            state: jumpsuit
+  - type: InitialBody
+    organs:
+      Torso: OrganCrabbidTorso
+      Head: OrganCrabbidHead
+      ArmLeft: OrganCrabbidArmLeft
+      ArmRight: OrganCrabbidArmRight
+      HandLeft: OrganCrabbidHandLeft
+      HandRight: OrganCrabbidHandRight
+      LegLeft: OrganCrabbidLegLeft
+      LegRight: OrganCrabbidLegRight
+      FootLeft: OrganCrabbidFootLeft
+      FootRight: OrganCrabbidFootRight
+      Eyes: OrganCrabbidEyes
+
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+  - type: HumanoidProfile
+    species: Crabbid
+
+- type: entity
+  parent:
+  - AppearanceCrabbid
+  - BaseSpeciesMobOrganic
+  id: MobCrabbid
+  name: Urist McCrabs
+
+  # Organs
+
+- type: entity
+  parent: OrganBase
+  id: OrganCrabbid
+  abstract: true
+  suffix: Crabbid
+
+- type: entity
+  id: OrganCrabbidMetabolizer
+  abstract: true
+  components:
+  - type: Metabolizer
+    metabolizerTypes: [ Crabbid ]
+
+- type: entity
+  parent: OrganCrabbid
+  id: OrganCrabbidInternal
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Vox/organs.rsi # Same as vox as placeholder
+
+- type: entity
+  id: OrganCrabbidVisual
+  abstract: true
+  components:
+  - type: VisualOrgan
+    data:
+      sprite: _Jakey/Mobs/Species/Crabbid/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Crabbid
+
+- type: entity
+  parent: [ OrganCrabbid, OrganCrabbidVisual ]
+  id: OrganCrabbidExternal
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Jakey/Mobs/Species/Crabbid/parts.rsi
+
+- type: entity
+  parent: [ OrganBaseTorso, OrganCrabbidExternal]
+  id: OrganCrabbidTorso
+
+- type: entity
+  parent: [ OrganBaseHead, OrganCrabbidExternal]
+  id: OrganCrabbidHead
+
+- type: entity
+  parent: [ OrganBaseArmLeft, OrganCrabbidExternal]
+  id: OrganCrabbidArmLeft
+
+- type: entity
+  parent: [ OrganBaseArmRight, OrganCrabbidExternal]
+  id: OrganCrabbidArmRight
+
+- type: entity
+  parent: [ OrganBaseLegLeft, OrganCrabbidExternal]
+  id: OrganCrabbidLegLeft
+
+- type: entity
+  parent: [ OrganBaseLegRight, OrganCrabbidExternal]
+  id: OrganCrabbidLegRight
+
+- type: entity
+  parent: [ OrganBaseFootLeft, OrganCrabbidExternal]
+  id: OrganCrabbidFootLeft
+
+- type: entity
+  parent: [ OrganBaseFootRight, OrganCrabbidExternal]
+  id: OrganCrabbidFootRight
+
+- type: entity
+  parent: [ OrganBaseHandLeft, OrganCrabbidExternal]
+  id: OrganCrabbidHandLeft
+
+- type: entity
+  parent: [ OrganBaseHandRight, OrganCrabbidExternal]
+  id: OrganCrabbidHandRight
+
+- type: entity
+  parent: [ OrganCrabbidVisual, OrganBaseEyes, OrganCrabbidInternal ]
+  id: OrganCrabbidEyes
