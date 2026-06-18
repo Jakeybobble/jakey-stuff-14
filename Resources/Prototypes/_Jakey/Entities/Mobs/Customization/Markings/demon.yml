@@ -1,0 +1,15 @@
+- type: marking
+  id: DemonEar
+  bodyPart: HeadTop
+  groupWhitelist: [ Demon ]
+  sprites:
+    - sprite: _Jakey/Mobs/Customization/Demon/ear_markings.rsi
+      state: ear
+
+- type: marking
+  id: DemonTailTail
+  bodyPart: Tail
+  groupWhitelist: [ Demon ]
+  sprites:
+    - sprite: _Jakey/Mobs/Customization/Demon/tail_markings.rsi
+      state: tail

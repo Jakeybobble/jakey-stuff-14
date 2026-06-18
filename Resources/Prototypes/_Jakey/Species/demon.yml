@@ -1,0 +1,7 @@
+- type: species
+  id: Demon
+  name: species-name-demon
+  roundStart: true
+  prototype: MobDemon
+  dollPrototype: AppearanceDemon
+  skinColoration: Hues
