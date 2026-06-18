@@ -16,6 +16,11 @@
           32:
             sprite: _Jakey/Mobs/Species/Crabbid/displacement.rsi
             state: jumpsuit
+      ears:
+        sizeMaps:
+          32:
+            sprite: _Jakey/Mobs/Species/Crabbid/displacement.rsi
+            state: ears
   - type: InitialBody
     organs:
       Torso: OrganCrabbidTorso
